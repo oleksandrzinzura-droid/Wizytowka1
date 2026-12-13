@@ -1,103 +1,33 @@
-:root {
-  --bg: #0d1117;
-  --panel: #161b22;
-  --border: #30363d;
-  --text: #e6edf3;
-  --muted: #8b949e;
-  --accent: #3fb950;
-}
+# Wizytówka
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+Projekt zaliczeniowy – prosta strona-wizytówka przedstawiająca moje umiejętności.
 
-body {
-  background-color: var(--bg);
-  background-image:
-    radial-gradient(circle at 20% 0%, rgba(63, 185, 80, 0.18), transparent 45%),
-    radial-gradient(circle at 85% 100%, rgba(56, 139, 253, 0.15), transparent 45%),
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-  background-size: auto, auto, 32px 32px, 32px 32px;
-  background-attachment: fixed;
-  min-height: 100vh;
-  color: var(--text);
-  font-family: "Segoe UI", system-ui, sans-serif;
-  line-height: 1.6;
-}
+## Zawartość
 
-.hero {
-  text-align: center;
-  padding: 4rem 1rem 2rem;
-}
+- `index.html` – struktura strony
+- `style.css` – style (ciemny motyw, układ responsywny)
 
-.prompt {
-  font-family: "Consolas", "Courier New", monospace;
-  color: var(--accent);
-  margin-bottom: 0.5rem;
-}
+## Uruchomienie lokalnie
 
-.hero h1 {
-  font-size: 2.6rem;
-}
+Wystarczy otworzyć plik `index.html` w przeglądarce.
 
-.subtitle {
-  color: var(--muted);
-  margin-top: 0.5rem;
-}
+## Publikacja na GitHub Pages
 
-main {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-}
+1. Wrzuć pliki do repozytorium na GitHubie.
+2. Wejdź w **Settings → Pages**.
+3. W sekcji *Build and deployment* wybierz **Deploy from a branch**, gałąź `main` i folder `/ (root)`.
+4. Po chwili strona będzie dostępna pod adresem `https://TWOJ-LOGIN.github.io/NAZWA-REPOZYTORIUM/`.
 
-main h2 {
-  font-size: 1.6rem;
-  margin-bottom: 1.5rem;
-  border-bottom: 2px solid var(--accent);
-  display: inline-block;
-  padding-bottom: 0.2rem;
-}
+## Domena
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-}
+**Darmowa (domyślna):** `https://TWOJ-LOGIN.github.io/NAZWA-REPOZYTORIUM/`. Jeśli repozytorium nazwiesz `TWOJ-LOGIN.github.io`, adres będzie krótszy: `https://TWOJ-LOGIN.github.io/`.
 
-.card {
-  background: var(--panel);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  padding: 1.2rem;
-  transition: transform 0.2s, border-color 0.2s;
-}
+**Własna domena (opcjonalnie):**
+1. Kup domenę u dowolnego rejestratora.
+2. W repozytorium utwórz plik `CNAME` zawierający tylko nazwę domeny, np. `moja-wizytowka.pl`.
+3. U rejestratora dodaj rekordy DNS: `A` na adresy GitHub Pages (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) lub `CNAME` wskazujący na `TWOJ-LOGIN.github.io` (dla `www`).
+4. W **Settings → Pages → Custom domain** wpisz domenę i zaznacz *Enforce HTTPS*.
 
-.card:hover {
-  transform: translateY(-4px);
-  border-color: var(--accent);
-}
+## Technologie
 
-.card h3 {
-  color: var(--accent);
-  margin-bottom: 0.6rem;
-}
-
-.card ul {
-  list-style: none;
-}
-
-.card li::before {
-  content: "› ";
-  color: var(--muted);
-}
-
-footer {
-  text-align: center;
-  color: var(--muted);
-  padding: 2rem 1rem;
-  font-size: 0.9rem;
-}
+HTML5, CSS3
